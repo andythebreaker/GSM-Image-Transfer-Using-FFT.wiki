@@ -30,7 +30,13 @@ end
 end
 ```
 
-the math behind it is:
+## 更正
+
+### 請以以下CODE為主
+
+https://github.com/andythebreaker/GSM-Image-Transfer-Using-FFT/blob/master/fftp3.m
+
+# the math behind it is:
 
 |file1|file2|
 |--|--|
