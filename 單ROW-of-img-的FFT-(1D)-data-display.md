@@ -7,3 +7,5 @@
 # phase
 
 ![圖片](https://github.com/andythebreaker/GSM-Image-Transfer-Using-FFT/assets/43373581/16f16f04-b82f-422c-aa4f-91723f083fc2)
+
+![圖片](https://github.com/andythebreaker/GSM-Image-Transfer-Using-FFT/assets/43373581/ffb3acd9-ba71-4506-85ab-3b7f6dae54b0)
